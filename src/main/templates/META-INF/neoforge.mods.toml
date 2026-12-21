@@ -90,7 +90,7 @@ description='''${mod_description}'''
     modId="gottschcore"
     type="required"
     # This version range declares a minimum of the current minecraft version up to but not including the next major version
-    versionRange="[1.21.1-2.5.0, 1.21.1-3.0.0]"
+    versionRange="[2.7.0,3.0.0)"
     ordering="BEFORE"
     side="SERVER"
 
@@ -98,7 +98,7 @@ description='''${mod_description}'''
     modId="eechelonsapi"
     type="required"
     # This version range declares a minimum of the current minecraft version up to but not including the next major version
-    versionRange="[1.21.1-1.0.0, 1.21.1-2.0.0]"
+    versionRange="[1.1.0,2.0.0)"
     ordering="BEFORE"
     side="SERVER"
 
